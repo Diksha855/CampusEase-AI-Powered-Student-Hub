@@ -107,7 +107,7 @@ CampusEase/
 3. Use the navbar to navigate between pages
 
 Or Check out
-[![Deploy with Vercel](vercel.com)](https://my-project-name-xyz.vercel.app)
+[![Deploy with Vercel](vercel.com)](https://campus-ease-ai-powered-student-hub-seven.vercel.app/index.html)
 
 _No installation or server required_
 
