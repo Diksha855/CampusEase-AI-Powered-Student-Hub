@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusEase | AI-Powered Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="overlay"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Campus<span>Ease</span></div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="notices.html">Notices</a>
+                <a href="calendar.html">Events</a>
+                <a href="articles.html">Articles</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Stay Ahead of the Curve.</h1>
+            <p>The first AI-powered campus management system for modern students.</p>
+            <button class="cta-btn" onclick="location.href='#ai-tool'">Try Gemini AI</button>
+        </section>
+
+        <section id="ai-tool" class="card">
+            <div class="ai-badge">Powered by Google Gemini</div>
+            <h2>✨ AI Smart-Summarizer</h2>
+            <p>Paste long campus circulars below to get an instant 3-point summary.</p>
+            <div class="ai-demo-box">
+                <textarea id="ai-input" placeholder="Example: Paste a long notice about exam rules here..."></textarea>
+                <button id="ai-btn">Summarize with AI</button>
+                <div id="ai-output" class="hidden-box">
+                    <strong>AI Summary:</strong>
+                    <ul id="summary-points"></ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="dashboard">
+            <div class="dashboard-card">
+                <div class="icon">📢</div>
+                <h3>Live Notices</h3>
+                <p>Latest official college updates.</p>
+                <a href="notices.html" class="link-btn">View Notices</a>
+            </div>
+            <div class="dashboard-card">
+                <div class="icon">📅</div>
+                <h3>Event Calendar</h3>
+                <p>Track exams and festivals.</p>
+                <a href="calendar.html" class="link-btn">Check Dates</a>
+            </div>
+            <div class="dashboard-card">
+                <div class="icon">📖</div>
+                <h3>Campus Articles</h3>
+                <p>Blogs written by students.</p>
+                <a href="articles.html" class="link-btn">Read More</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CampusEase | Hackathon Excellence</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
